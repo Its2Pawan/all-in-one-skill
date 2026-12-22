@@ -1,0 +1,12 @@
+{
+  "name": "all-in-one-skill",
+  "version": "1.0.0",
+  "description": "All-in-One Skill by Its2Pawan — 2868 skills direct, installer for Claude Code, Codex, Cursor, Gemini, Copilot, Windsurf, Muse",
+  "author": "Its2Pawan",
+  "license": "MIT",
+  "bin": { "all-in-one-skill": "bin/cli.js" },
+  "files": ["bin", "skills", "catalog", "docs", "scripts", "SKILL.md", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "https://github.com/Its2Pawan/all-in-one-skill.git" },
+  "keywords": ["agent-skills","claude-code","codex","cursor","gemini","copilot","windsurf","ai-agents"]
+}

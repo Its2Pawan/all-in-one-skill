@@ -1,49 +1,53 @@
-# 🧩 All-in-One Skill — 2,867 Skills, One Router
+# 🧩 All-in-One Skill — 2,868 Skills Direct
 
-![Skills](https://img.shields.io/badge/skills-2867-blue) ![Author](https://img.shields.io/badge/author-Its2Pawan-black) ![License](https://img.shields.io/badge/license-MIT-green) ![Categories](https://img.shields.io/badge/categories-20-purple)
+![Skills](https://img.shields.io/badge/skills-2868-blue) ![Author](https://img.shields.io/badge/author-Its2Pawan-black) ![License](https://img.shields.io/badge/license-MIT-green)
 
-**By [Its2Pawan](https://github.com/Its2Pawan)** — a master skill that routes any task to the right skill from a library of **2,867 installed skills**, organized into 20 categories.
+**By [Its2Pawan](https://github.com/Its2Pawan)** — every skill is **direct in this repo** under [`skills/`](skills/) (`skills/<name>/SKILL.md`), downloadable by any agent. No index-only trick.
 
-> This repo is an **index + router**, not a copy of every skill. Skill contents stay in their original folders/repos (size + licenses); this repo tells your agent which skill to open and when.
+## 🚀 Install with npx (any agent)
+```bash
+# Claude Code  -> ~/.claude/skills
+npx -y github:Its2Pawan/all-in-one-skill install claude
+# Codex        -> ~/.codex/skills
+npx -y github:Its2Pawan/all-in-one-skill install codex
+# Cursor       -> ~/.cursor/skills
+npx -y github:Its2Pawan/all-in-one-skill install cursor
+# Gemini CLI   -> ~/.gemini/skills
+npx -y github:Its2Pawan/all-in-one-skill install gemini
+# Copilot      -> ./.github/skills (project)
+npx -y github:Its2Pawan/all-in-one-skill install copilot --project
+# Windsurf     -> ~/.windsurf/skills
+npx -y github:Its2Pawan/all-in-one-skill install windsurf
+# Muse         -> ~/workspace/custom-skills
+npx -y github:Its2Pawan/all-in-one-skill install muse
+# Generic agents dir -> ~/.agents/skills
+npx -y github:Its2Pawan/all-in-one-skill install agents
+# ALL agents at once
+npx -y github:Its2Pawan/all-in-one-skill install all
+# Only specific skills
+npx -y github:Its2Pawan/all-in-one-skill install claude webdev,yt-viral,game-design-core
+```
 
-## ✨ Categories
-Webdev · YouTube/Video · Game-dev · Discord · Minecraft · Automation (830 Rube MCP skills) · Voice/Audio · Design · Android/Mobile · Security · AI Agents · Backend · Database · DevOps/Hosting · Marketing/Social · Writing/Content · Business/Finance · Testing/QA · Git/GitHub · General
+## 🔍 List / search
+```bash
+npx -y github:Its2Pawan/all-in-one-skill list
+npx -y github:Its2Pawan/all-in-one-skill search youtube
+```
 
-## 🚀 Setup
+## 📥 Direct download
 ```bash
 git clone https://github.com/Its2Pawan/all-in-one-skill.git
-cp -r all-in-one-skill ~/workspace/custom-skills/all-in-one
+cp -r all-in-one-skill/skills/* ~/.claude/skills/   # or your agent's skills dir
 ```
-Your agent discovers `all-in-one` and uses it first for every task.
-
-## 🔍 Search the catalog
+Single skill: open `skills/<name>/SKILL.md` on GitHub and copy it, or:
 ```bash
-python3 scripts/search-skills.py youtube --limit 10
-python3 scripts/search-skills.py discord --category discord
-python3 scripts/search-skills.py game --category game-dev
-```
-Full machine-readable index: [`catalog/skills-index.json`](catalog/skills-index.json) — name, category, path, description for all 2,867 skills.
-
-## 🧭 How routing works
-1. Task comes in → match work type to a category in `SKILL.md`.
-2. Search the index for the most specific skill.
-3. Read that skill's `SKILL.md` and follow it.
-4. Report which skill was used.
-
-## 🔄 Regenerate index
-After installing new skills into `~/workspace/custom-skills`:
-```bash
-python3 scripts/generate-index.py
+curl -L https://raw.githubusercontent.com/Its2Pawan/all-in-one-skill/main/skills/webdev/SKILL.md
 ```
 
-## 📦 What's inside
-| File | Purpose |
-|---|---|
-| `SKILL.md` | Master router skill (agent entry point) |
-| `catalog/skills-index.json` | 2,867-skill index with categories |
-| `scripts/search-skills.py` | CLI search over the index |
-| `scripts/generate-index.py` | Rebuild index from installed skills |
-| `docs/CATEGORIES.md` | Category guide |
+## 🧭 Router
+Root [`SKILL.md`](SKILL.md) is the master router — installed automatically as `all-in-one` skill. Catalog: [`catalog/skills-index.json`](catalog/skills-index.json), categories: [`docs/CATEGORIES.md`](docs/CATEGORIES.md).
+
+> Note: repo ships each skill's `SKILL.md` (the instruction file agents load). Some upstream skills also have helper scripts/assets in their original repos; those keep their own licenses. Review any skill before running scripts it mentions.
 
 ## License
-MIT © Its2Pawan. Indexed third-party skills keep their own licenses.
+MIT © Its2Pawan for this collection/installer. Individual skills keep their original licenses.
