@@ -1,5 +1,5 @@
 ---
-name: "2026"
+name: 2026
 description: Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.
 ---
 
