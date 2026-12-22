@@ -1,7 +1,7 @@
 {
   "name": "all-in-one-skill",
   "version": "1.0.0",
-  "description": "All-in-One Skill by Its2Pawan — 2868 skills direct, installer for Claude Code, Codex, Cursor, Gemini, Copilot, Windsurf, Muse",
+  "description": "All-in-One Skill Collected by Its2Pawan — 2868 skills direct, installer for Claude Code, Codex, Cursor, Gemini, Copilot, Windsurf, Muse",
   "author": "Its2Pawan",
   "license": "MIT",
   "bin": { "all-in-one-skill": "bin/cli.js" },

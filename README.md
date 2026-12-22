@@ -1,8 +1,8 @@
 # 🧩 All-in-One Skill — 2,868 Skills Direct
 
-![Skills](https://img.shields.io/badge/skills-2868-blue) ![Author](https://img.shields.io/badge/author-Its2Pawan-black) ![License](https://img.shields.io/badge/license-MIT-green)
+![Skills](https://img.shields.io/badge/skills-2868-blue) ![Author](https://img.shields.io/badge/collected_by-Its2Pawan-black) ![License](https://img.shields.io/badge/license-MIT-green)
 
-**By [Its2Pawan](https://github.com/Its2Pawan)** — every skill is **direct in this repo** under [`skills/`](skills/) (`skills/<name>/SKILL.md`), downloadable by any agent. No index-only trick.
+**Collected by [Its2Pawan](https://github.com/Its2Pawan)** — every skill is **direct in this repo** under [`skills/`](skills/) (`skills/<name>/SKILL.md`), downloadable by any agent. No index-only trick.
 
 ## 🚀 Install with npx (any agent)
 ```bash
@@ -50,4 +50,4 @@ Root [`SKILL.md`](SKILL.md) is the master router — installed automatically as 
 > Note: repo ships each skill's `SKILL.md` (the instruction file agents load). Some upstream skills also have helper scripts/assets in their original repos; those keep their own licenses. Review any skill before running scripts it mentions.
 
 ## License
-MIT © Its2Pawan for this collection/installer. Individual skills keep their original licenses.
+MIT — Collected by Its2Pawan for this collection/installer. Individual skills keep their original licenses.

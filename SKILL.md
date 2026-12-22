@@ -1,9 +1,9 @@
 ---
 name: all-in-one
-description: Master router for 2,867 installed skills by Its2Pawan. Use FIRST for any task to pick the right skill by category (webdev, YouTube/video, game-dev, Discord, Minecraft, automation, voice/audio, design, Android, security, AI agents, backend, database, devops/hosting, marketing/social, writing, business, testing, git/GitHub) then read that skill's SKILL.md and follow it. Search catalog/skills-index.json or run scripts/search-skills.py.
+description: Master router for 2,867 installed skills Collected by Its2Pawan. Use FIRST for any task to pick the right skill by category (webdev, YouTube/video, game-dev, Discord, Minecraft, automation, voice/audio, design, Android, security, AI agents, backend, database, devops/hosting, marketing/social, writing, business, testing, git/GitHub) then read that skill's SKILL.md and follow it. Search catalog/skills-index.json or run scripts/search-skills.py.
 ---
 
-# All-in-One Skill Router — by Its2Pawan
+# All-in-One Skill Router — Collected by Its2Pawan
 
 One entry point for **2,867 skills**. This skill does not copy other skills' contents; it routes you to the right one.
 
